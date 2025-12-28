@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AeroVibe Marketing Agency | Digital Marketing & SEO Services</title>
+    <meta name="description" content="AeroVibe Marketing Agency - Professional digital marketing, social media marketing, SEO services, and branding solutions for online growth strategies.">
+    <style>
+        /* Modern, Clean Design with Blue and Green Brand Colors */
+        :root {
+            --brand-blue: #0056b3;
+            --brand-green: #28a745;
+            --text-dark: #333333;
+            --text-light: #666666;
+            --bg-light: #f8f9fa;
+            --white: #ffffff;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.6;
+            color: var(--text-dark);
+            background-color: var(--white);
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+            transition: color 0.3s ease;
+        }
+
+        ul {
+            list-style: none;
+        }
+
+        /* Layout Utilities */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .section-padding {
+            padding: 80px 0;
+        }
+
+        .text-center {
+            text-align: center;
+        }
+
+        /* Header & Navigation */
+        header {
+            background-color: var(--white);
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 80px;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: 700;
+            color: var(--brand-blue);
+            display: flex;
+            align-items: center;
+        }
+
+        .logo span {
+            color: var(--brand-green);
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 30px;
+        }
+
+        .nav-links a:hover {
+            color: var(--brand-blue);
+        }
+
+        .cta-button {
+            background-color: var(--brand-green);
+            color: var(--white);
+            padding: 12px 25px;
+            border-radius: 50px;
+            font-weight: 600;
+            transition: background-color 0.3s ease;
+        }
+
+        .cta-button:hover {
+            background-color: #218838;
+            color: var(--white);
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, var(--brand-blue) 0%, #004494 100%);
+            color: var(--white);
+            padding: 100px 0;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 700px;
+            margin: 0 auto 30px;
+            opacity: 0.9;
+        }
+
+        .hero-btn {
+            background-color: var(--brand-green);
+            color: var(--white);
+            padding: 15px 35px;
+            border-radius: 50px;
+            font-size: 1.1rem;
+            font-weight: bold;
+            display: inline-block;
+        }
+
+        .hero-btn:hover {
+            background-color: #218838;
+        }
+
+        /* Services Section */
+        .services {
+            background-color: var(--bg-light);
+        }
+
+        .section-title {
+            font-size: 2.5rem;
+            color: var(--brand-blue);
+            margin-bottom: 15px;
+        }
+
+        .section-subtitle {
+            color: var(--text-light);
+            margin-bottom: 50px;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .service-card {
+            background: var(--white);
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            transition: transform 0.3s ease;
+            border-top: 4px solid var(--brand-blue);
+        }
+
+        .service-card:hover {
+            transform: translateY(-10px);
+        }
+
+        .service-card h3 {
+            margin-bottom: 15px;
+            color: var(--text-dark);
+        }
+
+        /* USP Section */
+        .usp {
+            background-color: var(--white);
+        }
+
+        .usp-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+        }
+
+        .usp-item {
+            text-align: center;
+        }
+
+        .usp-icon {
+            font-size: 40px;
+            color: var(--brand-green);
+            margin-bottom: 20px;
+        }
+
+        /* Case Studies */
+        .case-studies {
+            background-color: var(--bg-light);
+        }
+
+        .case-study-card {
+            background: var(--white);
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            margin-bottom: 30px;
+            display: flex;
+            flex-direction: column;
+            padding: 30px;
+        }
+
+        .metrics {
+            display: flex;
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        .metric-item {
+            flex: 1;
+            background: #eef7f1;
+            padding: 15px;
+            border-radius: 5px;
+            text-align: center;
+        }
+
+        .metric-value {
+            display: block;
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: var(--brand-green);
+        }
+
+        .metric-label {
+            font-size: 0.9rem;
+            color: var(--text-light);
+        }
+
+        /* Team Section */
+        .team {
+            background-color: var(--white);
+        }
+
+        .team-intro {
+            max-width: 800px;
+            margin: 0 auto;
+            font-size: 1.1rem;
+            color: var(--text-light);
+        }
+
+        /* Contact Section */
+        .contact {
+            background: linear-gradient(135deg, #1a1a1a 0%, #333333 100%);
+            color: var(--white);
+        }
+
+        .contact h2 {
+            color: var(--white);
+        }
+
+        .contact-info {
+            margin-top: 30px;
+            font-size: 1.2rem;
+        }
+
+        .contact-info p {
+            margin-bottom: 10px;
+        }
+
+        .contact-cta {
+            margin-top: 40px;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #111;
+            color: #888;
+            padding: 40px 0;
+            text-align: center;
+        }
+
+        .social-icons {
+            margin-bottom: 20px;
+        }
+
+        .social-icons a {
+            color: var(--white);
+            margin: 0 10px;
+            font-size: 1.2rem;
+        }
+
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2rem;
+            }
+            .nav-links {
+                display: none; /* Simplified for this example */
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="container navbar">
+            <a href="#" class="logo">Aero<span>Vibe</span></a>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#usp">Why Us</a></li>
+                    <li><a href="#results">Results</a></li>
+                    <li><a href="#team">Team</a></li>
+                </ul>
+            </nav>
+            <a href="#contact" class="cta-button">Get a Strategy Audit</a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <h1>Elevate Your Brand with AeroVibe</h1>
+            <p>Your premier digital marketing agency for social media marketing, SEO services, and online growth strategies. We help businesses generate leads and improve conversions.</p>
+            <a href="#contact" class="hero-btn">Book a Free Consultation</a>
+        </div>
+    </section>
+
+    <!-- Agency Overview -->
+    <section class="section-padding text-center">
+        <div class="container">
+            <h2 class="section-title">About AeroVibe</h2>
+            <p style="max-width: 800px; margin: 0 auto; color: var(--text-light);">
+                AeroVibe Marketing Agency is a results-driven firm dedicated to helping businesses grow online. With deep expertise in digital marketing, paid ads, content marketing, and brand strategy, we don't just create campaigns; we build pathways to revenue. Our focus is simple: generate leads, improve conversions, and maximize your ROI.
+            </p>
+        </div>
+    </section>
+
+    <!-- Services Offered -->
+    <section id="services" class="services section-padding">
+        <div class="container">
+            <div class="text-center">
+                <h2 class="section-title">Our Services</h2>
+                <p class="section-subtitle">Comprehensive branding solutions and marketing strategies.</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <h3>Social Media Marketing</h3>
+                    <p>Engaging content creation, daily posting, community engagement, and detailed analytics to build your tribe.</p>
+                </div>
+                <div class="service-card">
+                    <h3>Paid Advertising</h3>
+                    <p>High-converting campaigns across Facebook Ads, Instagram Ads, and Google Ads to drive instant traffic.</p>
+                </div>
+                <div class="service-card">
+                    <h3>SEO Services</h3>
+                    <p>On-page, off-page, and technical SEO to dominate search rankings and drive organic growth.</p>
+                </div>
+                <div class="service-card">
+                    <h3>Branding & Design</h3>
+                    <p>Professional graphic design and brand strategy to give your business a unique and memorable identity.</p>
+                </div>
+                <div class="service-card">
+                    <h3>Web Development</h3>
+                    <p>Fast, responsive, and conversion-optimized website development to turn visitors into customers.</p>
+                </div>
+                <div class="service-card">
+                    <h3>Email Marketing</h3>
+                    <p>Personalized email campaigns that nurture leads and increase customer lifetime value.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Unique Selling Proposition -->
+    <section id="usp" class="usp section-padding">
+        <div class="container">
+            <div class="text-center">
+                <h2 class="section-title">Why Choose AeroVibe?</h2>
+                <p class="section-subtitle">We stand out by delivering measurable results.</p>
+            </div>
+            <div class="usp-grid">
+                <div class="usp-item">
+                    <div class="usp-icon">&#128200;</div> <!-- Chart Icon -->
+                    <h3>Data-Driven Campaigns</h3>
+                    <p>We make decisions based on data, not guesswork, ensuring every dollar is spent wisely.</p>
+                </div>
+                <div class="usp-item">
+                    <div class="usp-icon">&#128176;</div> <!-- Money Bag Icon -->
+                    <h3>ROI-Focused Strategies</h3>
+                    <p>Our primary goal is to provide a substantial return on investment for your business.</p>
+                </div>
+                <div class="usp-item">
+                    <div class="usp-icon">&#129309;</div> <!-- Handshake Icon -->
+                    <h3>Small Business Friendly</h3>
+                    <p>Personalized solutions and pricing models designed to help growing businesses scale.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Case Studies / Results -->
+    <section id="results" class="case-studies section-padding">
+        <div class="container">
+            <div class="text-center">
+                <h2 class="section-title">Success Stories</h2>
+                <p class="section-subtitle">Real results for real businesses.</p>
+            </div>
+            
+            <div class="case-study-card">
+                <h3>E-Commerce Fashion Brand</h3>
+                <p>We implemented a targeted Facebook Ads strategy combined with email retargeting.</p>
+                <div class="metrics">
+                    <div class="metric-item">
+                        <span class="metric-value">150%</span>
+                        <span class="metric-label">ROI Increase</span>
+                    </div>
+                    <div class="metric-item">
+                        <span class="metric-value">3x</span>
+                        <span class="metric-label">Engagement Growth</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="case-study-card">
+                <h3>Local Dental Clinic</h3>
+                <p>A comprehensive Local SEO overhaul and Google My Business optimization campaign.</p>
+                <div class="metrics">
+                    <div class="metric-item">
+                        <span class="metric-value">300%</span>
+                        <span class="metric-label">Traffic Increase</span>
+                    </div>
+                    <div class="metric-item">
+                        <span class="metric-value">50+</span>
+                        <span class="metric-label">New Leads/Month</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team & Expertise -->
+    <section id="team" class="team section-padding text-center">
+        <div class="container">
+            <h2 class="section-title">Meet The Team</h2>
+            <p class="team-intro">
+                Our team consists of certified Google Ads specialists, creative content strategists, and SEO experts. We are passionate about digital innovation and dedicated to your brand's success.
+            </p>
+        </div>
+    </section>
+
+    <!-- Contact & CTA -->
+    <section id="contact" class="contact section-padding text-center">
+        <div class="container">
+            <h2>Ready to Grow Your Business?</h2>
+            <p>Get a strategy audit today and see how we can improve your online presence.</p>
+            
+            <div class="contact-info">
+                <p>&#9993; email@aerovibe.agency</p>
+                <p>&#9742; (555) 123-4567</p>
+                <p>LinkedIn: AeroVibe Agency</p>
+            </div>
+
+            <div class="contact-cta">
+                <a href="#" class="cta-button" style="background-color: var(--white); color: var(--brand-blue);">Book a Free Consultation</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="social-icons">
+                <a href="#">Facebook</a>
+                <a href="#">Instagram</a>
+                <a href="#">LinkedIn</a>
+                <a href="#">Twitter</a>
+            </div>
+            <p>&copy; 2023 AeroVibe Marketing Agency. All rights reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
